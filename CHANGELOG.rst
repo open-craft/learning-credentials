@@ -16,6 +16,15 @@ Unreleased
 
 *
 
+0.7.0 - 2026-12-15
+******************
+
+Removed
+=======
+
+* Redundant ``credential_type`` and ``learning_context_key`` fields from the ``Credential`` model. Use
+  ``configuration.credential_type`` and ``configuration.learning_context_key`` instead.
+
 0.6.0 - 2026-11-16
 ******************
 
